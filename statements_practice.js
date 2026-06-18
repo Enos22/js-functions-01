@@ -19,3 +19,5 @@ return interest;
 }
 let totalInterest = calculateInterest(1000, 0.05, 3);
 console.log("total interest earned:", totalInterest);
+
+module.exports = calculateInterest;
